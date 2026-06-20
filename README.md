@@ -11,7 +11,7 @@ Detect machine failures from multivariate sensor time series using a combination
 
 ## Project Overview
 
-Industrial machines generate continuous streams of sensor data — temperature, vibration, pressure, RPM. Anomalies in these signals can indicate impending failures. This project builds and compares two complementary approaches:
+Industrial machines generate continuous streams of sensor data, temperature, vibration, pressure, RPM. Anomalies in these signals can indicate impending failures. This project builds and compares two complementary approaches:
 
 | Approach | Method | Use Case |
 |---|---|---|
